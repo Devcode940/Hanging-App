@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1a1a2e">
+
+    <!-- Find Input -->
+    <EditText
+        android:id="@+id/etFind"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Find in page..."
+        android:textColor="#ffffff"
+        android:textColorHint="#888888"
+        android:background="@drawable/url_bg"
+        android:padding="12dp"
+        android:singleLine="true"
+        android:imeOptions="actionSearch"/>
+
+    <!-- Match Counter -->
+    <TextView
+        android:id="@+id/tvMatches"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 matches"
+        android:textSize="12sp"
+        android:textColor="#888888"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btnPrev"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="↑ Previous"
+            android:textSize="12sp"
+            android:backgroundTint="#667eea"/>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Next ↓"
+            android:textSize="12sp"
+            android:backgroundTint="#667eea"
+            android:layout_marginHorizontal="8dp"/>
+
+        <Button
+            android:id="@+id/btnClose"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Close"
+            android:textSize="12sp"
+            android:backgroundTint="#e94560"/>
+    </LinearLayout>
+</LinearLayout>

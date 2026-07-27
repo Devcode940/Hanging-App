@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#0a0a1a">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌐 Floating Browser Pro"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#ffffff"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="22 Features • Always On Top • Full Chromium"
+        android:textSize="14sp"
+        android:textColor="#667eea"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btnStartBrowser"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="🚀 Launch Floating Browser"
+        android:textSize="16sp"
+        android:backgroundTint="#667eea"
+        android:textColor="#ffffff"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnStopBrowser"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="⛔ Stop Browser"
+        android:textSize="16sp"
+        android:backgroundTint="#e94560"
+        android:textColor="#ffffff"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Requires 'Display over other apps' permission"
+        android:textSize="12sp"
+        android:textColor="#444466"
+        android:layout_marginTop="32dp"/>
+
+</LinearLayout>

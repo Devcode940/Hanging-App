@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/suggestionItemRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="10dp"
+    android:background="?attr/selectableItemBackground">
+
+    <!-- Suggestion Icon -->
+    <ImageView
+        android:id="@+id/ivSuggestionIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginEnd="10dp"
+        android:src="@android:drawable/ic_menu_search"/>
+
+    <!-- Suggestion Text -->
+    <TextView
+        android:id="@+id/tvSuggestionText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Suggestion"
+        android:textSize="13sp"
+        android:textColor="#ffffff"
+        android:maxLines="1"
+        android:ellipsize="end"/>
+
+    <!-- Suggestion Type -->
+    <TextView
+        android:id="@+id/tvSuggestionType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Search"
+        android:textSize="10sp"
+        android:textColor="#667eea"
+        android:layout_marginStart="8dp"/>
+</LinearLayout>

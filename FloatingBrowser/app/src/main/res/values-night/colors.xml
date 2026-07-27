@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<><resources>
+    <style name="Theme.FloatingBrowser.Night" parent="Theme.FloatingBrowser">
+        <!-- Identical to base theme since app is dark by default -->
+    </style>
+</resources>
