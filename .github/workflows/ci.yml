@@ -1,4 +1,4 @@
-name: Android CI
+name: Android CI & Build APK
 
 on:
   push:
@@ -27,3 +27,9 @@ jobs:
       run: |
         cd FloatingBrowser
         ./gradlew test assembleDebug --no-daemon
+
+    - name: Upload Debug APK Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: app-debug
+        path: FloatingBrowser/app/build/outputs/apk/debug/app-debug.apk
