@@ -775,7 +775,10 @@ class FloatingBrowserService : LifecycleService() {
         mediaSessionHelper?.release()
 
         tabManager.getAllTabs().forEach { tab ->
-            tab.webView?.destroy()
+            tab.webView?.let { wv ->
+                webViewContainer?.removeView(wv)
+                wv.destroy()
+            }
         }
 
         if (floatingView != null) {
